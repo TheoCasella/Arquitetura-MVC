@@ -39,6 +39,7 @@ O protótipo demonstra o ciclo essencial de interação do usuário, validado po
 ├── features/               # Especificações BDD (Arquivos .feature)
 │   └── steps/              # Implementação dos Testes em Python
 └── README.md
+```
 
 ## 🏁 Como Executar o Projeto
 
@@ -48,7 +49,7 @@ Certifique-se de ter o Python 3.x instalado e execute:
 
 ```bash
 pip install flask behave requests
-
+```
 Acesse: http://127.0.0.1:5000
 
 ### 3. 🧪 Rodar os Testes BDD
@@ -57,7 +58,7 @@ Com o servidor rodando, abra um novo terminal e execute:
 
 ```bash
 behave
-
+```
 ## 👨‍💻 Autor
 
 **Theo Casella**
